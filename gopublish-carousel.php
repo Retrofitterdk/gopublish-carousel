@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name:       Go:Publish Carousel
+ * Plugin URI:		  https://github.com/Retrofitterdk/gopublish-carousel
  * Description:       A carousel block for any blocks, built on native scrolling and the Interactivity API.
  * Version:           0.8.0
  * Requires at least: 6.8
